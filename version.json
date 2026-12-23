@@ -1,8 +1,8 @@
 {
-  "version": "2.4.1",
+  "version": "2.4.2",
   "release_date": "2026-12-23",
   "download_url": "https://github.com/thanhtk93-blip/tro-ly-mam-non-ai/releases/latest/download/TroLyMamNonAI_Setup.exe",
   "page_url": "https://github.com/thanhtk93-blip/tro-ly-mam-non-ai/releases/latest",
-  "size_bytes": 132225887,
-  "changelog": "- Nâng cấp lớn Tab 8 chuẩn Giáo án Điện tử Chiếu lớp Mầm non 16:9: 3 bộ màu cảnh quan mới (Cầu Vồng & Đồi Cỏ, Vườn Hoa Xuân, Cổ Tích Sân Khấu), 4 bố cục chuyên biệt (Chào mừng/Tạm biệt, Bìa 5 dòng chuẩn Mầm non, Tranh kể chuyện 85% màn hình + Speaker Notes cho cô, Bìa Trích dẫn & Trò chơi), 4 bộ Giáo án Điện tử hoàn chỉnh (Cậu bé Tích Chu 14 trang, Thơ Yêu Mẹ 12 trang, STEAM Quả Cam 13 trang, Toán Đếm đến 5) + Chế độ AI soạn Giáo án Điện tử tự động!\n- Tích hợp AI Cloud Proxy (mở lên bấm chạy AI ngay không cần dán Gemini Key), Bản quyền Ed25519 + Dùng thử 7 ngày — DTstudioAI (Zalo hỗ trợ: 0335.833.855)\n- Lõi PDF thương mại sạch 100% (pypdf + PDFium), bộ cài siêu gọn chỉ 132.2 MB"
+  "size_bytes": 132211950,
+  "changelog": "- Tích hợp Vẽ Ảnh AI Siêu Tốc (AI Cloud FLUX.1 — chỉ 2–4 giây/ảnh, miễn phí không cần Key/Thẻ!) làm nguồn mặc định cho toàn bộ 4 Tab: Tab 2 (Tranh tô màu AI), Tab 4 (Vẽ 4 cảnh Truyện 3D Pixar/Chibi), Tab 5 (Vẽ Nền Thiệp AI) & Tab 8 (Vẽ Tranh minh họa Slide Giáo án Điện tử), tự dự phòng mượt về AI Horde khi hết lượt ngày\n- Trọn bộ Giáo án Điện tử 16:9 Mầm non (4 mẫu Cậu bé Tích Chu, Thơ Yêu Mẹ, STEAM Quả Cam, Toán Đếm đến 5 + 3 bộ màu Cầu Vồng/Vườn Hoa/Cổ Tích + AI tự thiết kế Slide & Giáo án Pro)\n- Phiên bản Thương mại sạch 100% bởi DTstudioAI (Zalo hỗ trợ: 0335.833.855)"
 }
