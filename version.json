@@ -1,8 +1,8 @@
 {
-    "version":  "2.0.0",
-    "release_date":  "2026-12-21",
-    "download_url":  "https://github.com/thanhtk93-blip/tro-ly-mam-non-ai/releases/latest/download/TroLyMamNonAI.exe",
-    "page_url":  "https://github.com/thanhtk93-blip/tro-ly-mam-non-ai/releases/latest",
-    "changelog":  "- Phiên bản Pro Edition v2.0.0 với Trang chủ Tổng quan \u0026 11 phân hệ hoàn chỉnh\n- Tích hợp Danh sách lớp dùng chung, Logo trường học, Chuẩn WHO 24-72 tháng\n- Giọng đọc tiếng Việt AI (Edge-TTS), Tách tranh tô màu OpenCV Offline\n- Trò chơi TV (Vòng quay, Lật mảnh ghép, Đố vui A-B-C-D), Cắt nhạc, Slideshow MP4, Tiện ích PDF \u0026 Dọn file trùng\n- Tích hợp sẵn hệ thống Tự động kiểm tra và cập nhật phiên bản mới",
-    "size_bytes":  194785843
+  "version": "2.4.1",
+  "release_date": "2026-12-23",
+  "download_url": "https://github.com/thanhtk93-blip/tro-ly-mam-non-ai/releases/latest/download/TroLyMamNonAI_Setup.exe",
+  "page_url": "https://github.com/thanhtk93-blip/tro-ly-mam-non-ai/releases/latest",
+  "size_bytes": 132225887,
+  "changelog": "- Nâng cấp lớn Tab 8 chuẩn Giáo án Điện tử Chiếu lớp Mầm non 16:9: 3 bộ màu cảnh quan mới (Cầu Vồng & Đồi Cỏ, Vườn Hoa Xuân, Cổ Tích Sân Khấu), 4 bố cục chuyên biệt (Chào mừng/Tạm biệt, Bìa 5 dòng chuẩn Mầm non, Tranh kể chuyện 85% màn hình + Speaker Notes cho cô, Bìa Trích dẫn & Trò chơi), 4 bộ Giáo án Điện tử hoàn chỉnh (Cậu bé Tích Chu 14 trang, Thơ Yêu Mẹ 12 trang, STEAM Quả Cam 13 trang, Toán Đếm đến 5) + Chế độ AI soạn Giáo án Điện tử tự động!\n- Tích hợp AI Cloud Proxy (mở lên bấm chạy AI ngay không cần dán Gemini Key), Bản quyền Ed25519 + Dùng thử 7 ngày — DTstudioAI (Zalo hỗ trợ: 0335.833.855)\n- Lõi PDF thương mại sạch 100% (pypdf + PDFium), bộ cài siêu gọn chỉ 132.2 MB"
 }
